@@ -1,7 +1,11 @@
-# IMU_Humanoid
+# IMU_Humanoid_heading
 
-Inertial-only whole-body teleoperation of a Unitree G1:
+Code, checkpoints and training overlay of the paper's heading policy for inertial-only
+whole-body teleoperation of a Unitree G1:
 IMU (Xsens Awinda) → GlobalPose → SMPL-X → GMR retargeting → tracking policy → G1.
+
+The current robot demo uses a different policy (NVIDIA SONIC) and lives in
+[IMU_Humanoid_SONIC_demo](https://github.com/mintlabkorea/IMU_Humanoid_SONIC_demo).
 
 ## Checkpoints
 
